@@ -1,8 +1,5 @@
 # Excel Writer - Java Library
 
-Chaithra Kopparam Cheluvaiah,
-Senior Software Engineer, IAE-Data Services, Envestnet Yodlee
-
 **ABSTRACT**
 ***
 We often require the data in the excel files (preferred format), which is used by the Managers, Business Analysts, and others for viewing and manipulating the data to gain more insight. Excel files make the data helpful for effective decision making and to conclude. This Excel Writer Java library eliminates boilerplate code, written in automation tools that generate reports. It reduces approximately _100-150 lines_ of boilerplate code. Developers can concentrate more on the implementation of business logic rather than coding for report generation.
